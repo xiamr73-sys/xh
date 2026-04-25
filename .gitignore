@@ -1,0 +1,6 @@
+.DS_Store
+*.pyc
+__pycache__/
+spot_inflow_monitor_package/.venv/
+spot_inflow_monitor_package/data/logs/*.out
+spot_inflow_monitor_package/data/logs/*.pid
